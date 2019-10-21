@@ -6,5 +6,5 @@ This, like all the code on this repository, is written in Python3. I can promise
 ### Basic
 Basic is a module in the CrypMath package, it contains - as you may have guessed - basic math functions which are none the less valuable for cryptography.
 
-The easiest way to see how to use this module is to check out this [EXAMPLE](../../mathDriver.py) which doubles as a test file for all functions in the module.
+The easiest way to see how to use this module is to check out this [EXAMPLE](https://github.com/mjbenninghofen/CSC412/blob/master/mathDriver.py) which doubles as a test file for all functions in the module.
 
