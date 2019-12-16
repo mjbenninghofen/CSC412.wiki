@@ -41,3 +41,22 @@ Finally, if a^(p) % n is equal to 1 we know that a is not a primitive root (mod 
 
 #### [isSquare(n)](https://github.com/mjbenninghofen/CSC412/blob/673faabfd494bd782fea098d92cee1df5d339857/CrypMath/basic.py#L215):
 Returns true if the given value is a square.
+
+### [Chinese Remainder](https://github.com/mjbenninghofen/CSC412/blob/master/CrypMath/chineseRemainder.py):
+There are certain things whose number is unknown. If we count them by threes, we have two left over; by fives, we have three left over; and by sevens, two are left over. How many things are there?
+
+Originally this question was posed by Sunzi, a Chinese mathematician  in the 3rd century.
+
+This function answers that question.
+
+### Factoring
+Four factoring algorithms so that you can put Fermat and Pollard in head to head competition.
+
+#### [factor(n, m=0, b=5)](https://github.com/mjbenninghofen/CSC412/blob/673faabfd494bd782fea098d92cee1df5d339857/CrypMath/factoring.py#L4):
+This factor function actually contains 3 different algorithms to factor n. Use m to select between them:
+m = 0 : Fermat's Factorization Method (default)
+m = 1 : Pollard's Rho
+m = 2 : Pollard's P-1
+
+#### [SQUFOF(n, k, doPrint=False)](https://github.com/mjbenninghofen/CSC412/blob/673faabfd494bd782fea098d92cee1df5d339857/CrypMath/factoring.py#L62):
+Shank's square forms factorization is an improvement on Fermat's Factorization method. It is not the most efficient method, but it is small enough to fit on modest calculators. This implementation is based on the algorithm section of this page: https://en.wikipedia.org/wiki/Shanks%27s_square_forms_factorization
