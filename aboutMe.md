@@ -1,0 +1,6 @@
+## About me
+My interest in Crypto has increased over the semester, especially because it challenged me from a math perspective. I have learned a lot about Abstract Algebra in the pursuit of understanding this, and I feel that I can approach these subjects more easily now that I have had some contact with Abstract. I am particularly interested in the new fields of Crypto, namely quantum computing and the impact that it will have on security. [Here](https://www.youtube.com/watch?v=zcqZHYo7ONs) is a video that pushed me to research the topic on my own a bit.
+
+As a defense against quantum computers breaking systems that were extremely secure in the past, key sizes have gone up, which of course makes the processing take more time. I figured that running RSA in parallel would be great in a world where all new computers (including phones) have GPUs, and upon looking into it I found [this paper](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.428.6419&rep=rep1&type=pdf) discussing just that (and quite a while ago as well).
+
+I had hoped to write an implementation of this to see what kind of speedup modern hardware would have over the much slower stuff that they used in that paper. Specifically the GPU, as my modern hardware is [over 1000% faster](https://gpu.userbenchmark.com/Compare/Nvidia-GeForce-GT-630M-vs-AMD-RX-580/m7814vs3923).
